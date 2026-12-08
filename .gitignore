@@ -1,0 +1,11 @@
+# Python environment
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset files - do not upload to GitHub
+**/data/raw/
+**/data/processed/
+
+# Python generated files
+*.pyc
